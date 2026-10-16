@@ -10,7 +10,7 @@ dotenv.config();
 
 mongoose
   .connect(
-    "mongodb+srv://<your username>:<your password>@cluster0.5zcbmda.mongodb.net/blog?retryWrites=true&w=majority&appName=Cluster0"
+    "mongodb+srv://name:password@cluster0.bsmvz8p.mongodb.net/"
   )
   .then(() => console.log("db ok"))
   .catch((e) => console.log("db error", e));
